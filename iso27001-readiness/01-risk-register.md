@@ -42,4 +42,13 @@ This simulated register assesses 15 PeachtreePay information-security risks usin
 
 ## Interpretation
 
-Residual scores are estimates contingent on successful treatment implementation and validation. They should not be presented as tested outcomes while the related remediation remains planned.
+Residual scores are estimates contingent on successful treatment implementation and validation. For Risks 2–15, the listed residual scores remain proposed outcomes because the related treatments are still planned.
+
+Risk 1 is the documented exception: the simulated [MFA corrective-action and retest](11-mfa-corrective-action-retest.md) confirmed enforcement for 108 of 108 accounts, closed all three initial exceptions, and supports the residual score of 10 (Medium) with continued quarterly monitoring.
+
+## Current Status Rollforward
+
+| Scope | Treatment status | Residual-risk status |
+|---|---|---|
+| Risk 1 — MFA | Closed — Remediated and Retested | 10 (Medium) — supported by simulated testing |
+| Risks 2–15 | Planned | Proposed; requires implementation evidence, testing, and risk-owner review |
