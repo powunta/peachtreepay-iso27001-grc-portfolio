@@ -1,6 +1,6 @@
 # Phil Owunta | GRC Portfolio
 
-> **Simulated educational portfolio work — not real client engagements.** PeachtreePay and Peachtree Health Clinic are fictional organizations. All records, findings, vendors, accounts, and risk assessments are invented; no real customer, patient, production, or protected health information is included.
+> **Simulated educational portfolio work — not real client engagements.** PeachtreePay, Peachtree Health Clinic, and Harbor Analytics are fictional organizations. All records, findings, vendors, accounts, and risk assessments are invented; no real customer, patient, production, or protected health information is included.
 
 This portfolio demonstrates how an entry-level GRC analyst translates business context into risk decisions, control assessments, evidence requests, control testing, remediation plans, vendor decisions, and management communication.
 
@@ -74,7 +74,7 @@ The Markdown pages are optimized for quick browser review. These files provide f
 
 ## Interview summary
 
-> I built three simulated GRC case studies spanning ISO 27001 readiness, third-party risk, and HIPAA security risk. For a fictional fintech organization, I defined scope and assets, scored 15 risks, assessed 12 control areas, mapped selected Annex A controls, documented evidence needs, and prioritized a 90-day remediation plan. I then tested a simulated MFA population, identified two unsupported exceptions, validated corrective actions, retested the complete 108-account population at 100% coverage, closed the finding, supported a Medium residual-risk decision, and mapped the objective to NIST CSF 2.0 and SOC 2. I also assessed a critical SaaS vendor and made a conditional-approval recommendation. To demonstrate healthcare GRC skills, I scoped ePHI exposure, assessed selected HIPAA safeguards, analyzed 12 risks, and tested 24 synthetic EHR termination records. Across the projects, I connect risks, controls, evidence, testing, ownership, remediation, and business decisions while clearly documenting the limits of simulated work.
+> I built three simulated GRC case studies spanning ISO 27001 readiness, third-party risk, and HIPAA security risk, plus a supporting customer-security-assurance exercise. For a fictional fintech organization, I defined scope and assets, scored 15 risks, assessed 12 control areas, mapped selected Annex A controls, documented evidence needs, and prioritized a 90-day remediation plan. I then tested a simulated MFA population, identified two unsupported exceptions, validated corrective actions, retested the complete 108-account population at 100% coverage, closed the finding, supported a Medium residual-risk decision, and mapped the objective to NIST CSF 2.0 and SOC 2. I also assessed a critical SaaS vendor and made a conditional-approval recommendation. To demonstrate healthcare GRC skills, I scoped ePHI exposure, assessed selected HIPAA safeguards, analyzed 12 risks, and tested 24 synthetic EHR termination records. Across the projects, I connect risks, controls, evidence, testing, ownership, remediation, and business decisions while clearly documenting the limits of simulated work.
 
 ## Important limitations
 
